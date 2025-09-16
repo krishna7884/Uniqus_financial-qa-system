@@ -1,0 +1,23 @@
+[
+  {
+    "company": "MSFT",
+    "year": 2023,
+    "section": "md_a",
+    "chunk_id": 0,
+    "length": 44
+  },
+  {
+    "company": "GOOGL",
+    "year": 2023,
+    "section": "md_a",
+    "chunk_id": 0,
+    "length": 55
+  },
+  {
+    "company": "NVDA",
+    "year": 2024,
+    "section": "md_a",
+    "chunk_id": 0,
+    "length": 45
+  }
+]
